@@ -8,4 +8,4 @@ for(let i = intialNumber; i<=finalNumber;i++){
     sum = sum + i;
 
 }
-console.log(sum);
+console.log(`The sum of number from m to n is ${sum}`);
